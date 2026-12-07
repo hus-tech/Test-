@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحدث مع الذكاء الاصطناعي</title>
+    <link rel="stylesheet" href="schedule-management.css">
+</head>
+<body>
+    <header>
+        <!-- زر لتبديل اللغة -->
+        <div class="language-toggle">
+            <button id="lang-toggle" onclick="toggleLanguage()">EN</button>
+        </div>
+    
+        <!-- قائمة التحكم -->
+        <nav class="control-menu">
+            <ul>
+                <li><a href="profile.html" id="profile-link"> ملفي الشخصي</a></li>
+                <li><a href="page2.html" id="home-link"> القائمة رئيسية</a></li>
+                <li><a href="page2.html" onclick="history.back()" id="back-link">الخلف</a></li>
+                <li><a href="index.html" onclick="logout()" id="logout-link">⬅ تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+<main>
+    <center>
+    <h1>مرحبًا بك في صفحة تعديل الجداول التلقائية</h1>
+    </center>
+    <div class="chat-container">
+        <div class="chat-box" id="chat-box">
+            <p class="bot-message">مرحبًا! كيف يمكنني مساعدتك اليوم؟ 😊</p>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="اكتب رسالتك هنا...">
+            <button onclick="sendMessage()"> إرسال</button>
+        </div>
+    </div>
+</main>
+<center>
+<footer>
+    <p>© 2025 منصة الذكاء الاصطناعي التعليمي - جميع الحقوق محفوظة</p>
+</footer>
+</center>
+<!-- ✅ ربط ملف الجافا الخارجي -->
+<script src="schedule.js"> </script>
+
+</body>
+</html>

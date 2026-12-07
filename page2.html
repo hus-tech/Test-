@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الذكاء الاصطناعي التعليمي</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script defer src="script.js"></script> <!-- إضافة ملف JavaScript منفصل -->
+</head>
+<body>
+
+<header>
+    <!-- زر لتبديل اللغة -->
+    <div class="language-toggle">
+        <button id="lang-toggle">EN</button>
+    </div>
+
+    <!-- قائمة التحكم -->
+    <nav class="control-menu">
+        <ul>
+            <li><a href="Profile.html" id="profile-link">ملفي الشخصي</a></li>
+            <li><a href="#" id="home-link">القائمة الرئيسية</a></li>
+            <li><a href="request.html" onclick="history.back()" id="back-link">طلباتي</a></li>
+            <li><a href="#" onclick="logout()" id="logout-link">تسجيل الخروج</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <center>
+    <section class="intro">
+        <h2 id="welcome-message">مرحبًا بك في المستقبل الذكي للتعليم</h2>
+        <p id="intro-description">هذه المنصة توفر لك إدارة الجداول الدراسية تلقائيًا، كما يمكنك التفاعل مع الذكاء الاصطناعي للحصول على إجابات فورية أو دورات تعليمية.</p>
+    </section>
+    </center>
+    <br><br>
+    <section class="services">
+        <div class="service-box" onclick="location.href='schedule-management.html'">
+            <h3 id="schedule-title">إدارة الجداول</h3>
+            <p id="schedule-description">تنظيم الجداول الدراسية دون تدخل يدوي عبر الذكاء الاصطناعي.</p>
+        </div>
+        
+        <div class="service-box" onclick="location.href='chatbot.html'">
+            <h3 id="ai-chat-title">التحدث مع الذكاء الاصطناعي</h3>
+            <p id="ai-chat-description">مساعد ذكي يجيب على استفساراتك التعليمية بطريقة فورية.</p>
+        </div>
+
+        <div class="service-box" onclick="location.href='false.html'">
+            <h3 id="ai-guidance-title">تعليمات حول استخدام الذكاء الاصطناعي</h3>
+            <p id="ai-guidance-description">اضغط للتعرف على الممارسات الخاطئة لاستخدام الذكاء الاصطناعي وتفاديها.</p>
+        </div>
+            
+        <div class="service-box" onclick="location.href='course.html'">
+            <h3 id="courses-title">الدورات التعليمية</h3>
+            <p id="courses-description">الوصول إلى أحدث الدورات التعليمية لمواكبة التطور التقني.</p>
+        </div>
+        <div class="service-box" onclick="location.href='analysis.html'">
+            <h3 id="analytics-title">تحليلات البيانات الذكية</h3>
+            <p id="analytics-description">اكتشاف أنماط بيانات مهمة تساعد في اتخاذ قرارات أفضل.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <center>
+        <p id="footer-text">© 2025 منصة الذكاء الاصطناعي التعليمي - جميع الحقوق محفوظة</p>
+    </center>
+</footer>
+
+<script>
+const translations = {
+    "ar": {
+        "profile-link": "ملفي الشخصي",
+        "home-link": "القائمة الرئيسية",
+        "back-link": "طلباتي",
+        "logout-link": "تسجيل الخروج",
+        "welcome-message": "مرحبًا بك في المستقبل الذكي للتعليم",
+        "intro-description": "هذه المنصة توفر لك إدارة الجداول الدراسية تلقائيًا، كما يمكنك التفاعل مع الذكاء الاصطناعي للحصول على إجابات فورية أو دورات تعليمية.",
+        "schedule-title": "إدارة الجداول",
+        "schedule-description": "تنظيم الجداول الدراسية دون تدخل يدوي عبر الذكاء الاصطناعي.",
+        "ai-chat-title": "التحدث مع الذكاء الاصطناعي",
+        "ai-chat-description": "مساعد ذكي يجيب على استفساراتك التعليمية بطريقة فورية.",
+        "ai-guidance-title": "تعليمات حول استخدام الذكاء الاصطناعي",
+        "ai-guidance-description": "اضغط للتعرف على الممارسات الخاطئة لاستخدام الذكاء الاصطناعي وتفاديها.",
+        "courses-title": "الدورات التعليمية",
+        "courses-description": "الوصول إلى أحدث الدورات التعليمية لمواكبة التطور التقني.",
+        "analytics-title": "تحليلات البيانات الذكية",
+        "analytics-description": "اكتشاف أنماط بيانات مهمة تساعد في اتخاذ قرارات أفضل.",
+        "footer-text": "© 2025 منصة الذكاء الاصطناعي التعليمي - جميع الحقوق محفوظة"
+    },
+    "en": {
+        "profile-link": "My Profile",
+        "home-link": "Main Menu",
+        "back-link": "My Requests",
+        "logout-link": "Logout",
+        "welcome-message": "Welcome to the Future of Smart Education",
+        "intro-description": "This platform offers automated schedule management and allows you to interact with AI for instant answers or educational courses.",
+        "schedule-title": "Schedule Management",
+        "schedule-description": "Organize your study schedule automatically with AI.",
+        "ai-chat-title": "Chat with AI",
+        "ai-chat-description": "An intelligent assistant that provides instant educational answers.",
+        "ai-guidance-title": "AI Usage Guidelines",
+        "ai-guidance-description": "Click to learn about common AI misuse practices and avoid them.",
+        "courses-title": "Educational Courses",
+        "courses-description": "Access the latest educational courses to stay up-to-date with technology.",
+        "analytics-title": "Smart Data Analytics",
+        "analytics-description": "Discover important data patterns that help make better decisions.",
+        "footer-text": "© 2025 AI Education Platform - All Rights Reserved"
+    }
+};
+
+let currentLanguage = "ar";
+
+function toggleLanguage() {
+    currentLanguage = currentLanguage === "ar" ? "en" : "ar";
+    Object.keys(translations[currentLanguage]).forEach(id => {
+        let element = document.getElementById(id);
+        if (element) element.textContent = translations[currentLanguage][id];
+    });
+
+    document.getElementById("lang-toggle").textContent = currentLanguage === "ar" ? "EN" : "AR";
+}
+
+document.getElementById("lang-toggle").addEventListener("click", toggleLanguage);
+</script>
+
+</body>
+</html>

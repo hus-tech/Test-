@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="request.css">
+</head>
+<body>
+<header>
+    <!-- زر لتبديل اللغة -->
+    <div class="language-toggle">
+        <button id="lang-toggle" onclick="toggleLanguage()">EN</button>
+    </div>
+
+    <!-- قائمة التحكم -->
+    <nav class="control-menu">
+        <ul>
+            <li><a href="profile.html" id="profile-link"> ملفي الشخصي</a></li>
+            <li><a href="page2.html" id="home-link"> القائمة رئيسية</a></li>
+            <li><a href="page2.html" onclick="history.back()" id="back-link">الخلف</a></li>
+            <li><a href="index.html" onclick="logout()" id="logout-link">⬅ تسجيل الخروج</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <center>
+    <section class="intro">
+        <h2 id="welcome-message">🚀 نظام إدارة الطلبات الأكاديمية</h2>
+        <p id="intro-description">يمكنك هنا متابعة جميع طلباتك الأكاديمية، مثل تعديل الجداول الدراسية، تسجيل المقررات، وإجراءات التخرج.</p>
+    </section>
+    </center>
+    <!-- 📝 قسم الطلبات الأكاديمية -->
+    <section class="academic-requests">
+        <h2>سجل الطلبات الأكاديمية - تخصص نظم المعلومات الإدارية</h2>
+
+        <!-- ✅ طلبات تم معالجتها -->
+        <div class="request-box processed">
+            <h3>📄 طلبات تم معالجتها</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>رقم الطلب</th>
+                        <th>نوع الطلب</th>
+                        <th>المقرر الدراسي</th>
+                        <th>التاريخ</th>
+                        <th>الحالة</th>
+                        <th>الملاحظات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#20231024</td>
+                        <td>تعديل جدول المحاضرات</td>
+                        <td>إدارة قواعد البيانات</td>
+                        <td>10/05/2025</td>
+                        <td class="status-approved">موافقة نهائية</td>
+                        <td>تم تعديل الجدول بما يتناسب مع أوقات المحاضرات الأخرى.</td>
+                    </tr>
+                    <tr>
+                        <td>#20231025</td>
+                        <td>إضافة مقرر جديد</td>
+                        <td>تحليل وتصميم النظم</td>
+                        <td>12/05/2025</td>
+                        <td class="status-approved">تم التنفيذ</td>
+                        <td>تم تسجيل المقرر في النظام بنجاح.</td>
+                    </tr>
+                    <tr>
+                        <td>#20231026</td>
+                        <td>إلغاء مقرر</td>
+                        <td>إدارة المشاريع </td>
+                        <td>15/05/2025</td>
+                        <td class="status-rejected">تم الرفض</td>
+                        <td>المقرر إلزامي ضمن الخطة الدراسية، لا يمكن إلغاؤه.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- ⏳ طلبات تحت المراجعة -->
+        <div class="request-box pending">
+            <h3>⌛ طلبات تحت المراجعة</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>رقم الطلب</th>
+                        <th>نوع الطلب</th>
+                        <th>المقرر الدراسي</th>
+                        <th>التاريخ</th>
+                        <th>الحالة</th>
+                        <th>الملاحظات</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>#20231030</td>
+                        <td>طلب تغيير موعد محاضرة</td>
+                        <td>نظم دعم القرار</td>
+                        <td>17/05/2025</td>
+                        <td class="status-review">قيد المراجعة</td>
+                        <td>بانتظار موافقة إدارة القسم.</td>
+                    </tr>
+                    <tr>
+                        <td>#20231031</td>
+                        <td>طلب إعادة التسجيل</td>
+                        <td>إدارة المعرفة</td>
+                        <td>19/05/2025</td>
+                        <td class="status-review">بانتظار القرار</td>
+                        <td>تم تحويل الطلب إلى لجنة المقررات الأكاديمية.</td>
+                    </tr>
+                    <tr>
+                        <td>#20231032</td>
+                        <td>تعديل تعارض الاختبارات النهائية</td>
+                        <td>أمن نظم تكنولوجيا المعلومات</td>
+                        <td>21/05/2025</td>
+                        <td class="status-review">قيد النظر</td>
+                        <td>يتم مراجعة الجدول الجديد من قبل الإدارة.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<center>
+<footer>
+    <p>© 2025 منصة الذكاء الاصطناعي التعليمي - جميع الحقوق محفوظة</p>
+</footer>
+</center>
+</body>
+</html>

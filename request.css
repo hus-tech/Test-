@@ -1,0 +1,175 @@
+/* تحسين تصميم الصفحة */
+body {
+    font-family: "Arial", sans-serif;
+    background-image: url('sour/58aea3534a20e.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(4px);
+    margin: 0;
+    padding: 0;
+    color: #000000;
+}
+
+/* تحسين عرض الجدول */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* تحسين عناوين الجدول */
+th {
+    background-color: #0077b6;
+    color: white;
+    font-weight: bold;
+    padding: 12px;
+}
+
+/* تحسين الخلايا داخل الجدول */
+td {
+    color: #000;
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+/* تحسين الحدود */
+th, td {
+    border: 1px solid #333;
+}
+
+/* تحسين عرض الجدول ليكون قابلاً للتمرير */
+.academic-requests {
+    text-align: center;
+    margin: 30px auto;
+    width: 90%;
+    overflow-x: auto;
+}
+
+/* تحسين الحالات */
+.status-approved {
+    color: #28a745;
+    font-weight: bold;
+}
+
+.status-rejected {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.status-review {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+
+/* 🔹 تحسين تصميم القائمة العلوية */
+header {
+    background: rgba(4, 62, 77, 0.9);
+    backdrop-filter: blur(8px); /* تأثير زجاجي فاخر */
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* تحسين عناصر القائمة */
+nav ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}
+
+nav ul li a:hover {
+    background: linear-gradient(135deg, #00c6ff, #0077b6);
+    transform: scale(1.07);
+}
+
+/* Control menu styling */
+.control-menu {
+    background: rgba(4, 62, 77, 0.85);
+    padding: 1px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 7px;
+}
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    background: linear-gradient(135deg, rgb(63, 63, 63), #5cd7fc); /* Gradient from blue to pink */
+    color: white;
+    font-size: 18px;
+    border-radius: 12px;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Language toggle button styling */
+.language-toggle {
+    position: absolute;
+    top: 8px;
+    left: 20px;
+    z-index: 10;
+}
+
+.language-toggle button {
+    background-color: #63addf;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.language-toggle button:hover {
+    background-color: #ff6347;
+    transform: scale(1.1);
+}
+/* 🔹 تحسين تنسيق قسم الطلبات الأكاديمية */
+.academic-requests {
+    text-align: center;
+    margin: 30px auto;
+    width: 90%;
+}
+
+/* 📝 مربعات الطلبات */
+.request-box {
+    background: rgba(177, 177, 177, 0.98);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease-in-out;
+}
+.intro {
+    background: rgb(103, 156, 255);
+    font-size: large;
+    padding: 0.4px;
+     width: 100%;
+    box-shadow: 0 6px 15px rgba(2, 2, 2, 0.692);
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    padding: 0.4px;
+}

@@ -1,0 +1,148 @@
+
+body {
+      min-height: 143vh;
+    display: flex;
+    font-family: "Arial", sans-serif;
+    background-image: url('sour/58aea3534a20e.avif');
+    background-size: cover;
+    background-position: center;
+    justify-content: center;
+    align-items: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(6px);
+    margin: 0;
+    padding: 0;
+    transition: opacity 0.5s ease-in-out, transform 0.4s ease-in-out; /* تحسين الانتقال */
+    position: relative;
+}
+
+/* تحسين صندوق تسجيل الدخول */
+.login-container {
+    background-color: rgba(255, 255, 255, 0.97);
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.781);
+    width: 400px;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out; /* جعل الدخول أكثر سلاسة */
+}
+
+/* تحسين حقول الإدخال */
+.input-group {
+    margin: 15px 0;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 16px;
+    color: #333;
+}
+
+.input-group input {
+    width: 90%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    background: rgb(245, 243, 243);
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease-in-out;
+    outline: none;
+    font-weight: 600; /* جعل النص غامقًا قليلاً */
+    color: #444; /* يمكنك تغيير اللون هنا إذا أردت */
+}
+
+.input-group input:focus {
+    background: rgb(231, 231, 231);
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+/* تحسين زر تسجيل الدخول */
+.login-btn {
+    width: 32%;
+    padding: 16px;
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 9px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.1s ease-in-out;
+}
+
+.login-btn:hover {
+    background: linear-gradient(45deg, #0056b3, #0091ff);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+    transform: scale(1.08);
+}
+
+/* تأثير خروج الصفحة */
+.page-transition {
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.page-transition.hide {
+    opacity: 0;
+    transform: scale(0.95); /* إضافة تأثير تقلص بسيط عند الخروج */
+}
+
+/* تحسين تأثيرات ظهور المحتوى */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-30px); /* تأثير انزلاق داخلي */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* تحسين انتقال الصفحة عند الإرسال */
+@keyframes slideOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+
+.page-transition.hide {
+    animation: slideOut 0.5s ease-in-out;
+}
+
+/* إلحكومة الرقمية*/
+.footer-image img {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+    padding-bottom: 20px;
+    max-width: 300px;
+}
+.captcha-container {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+        .captcha-box {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-left: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: center;
+            width: 80px;
+            background-color: #f9f9f9;
+        }

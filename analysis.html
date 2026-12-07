@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة التحليلات الأكاديمية بالذكاء الاصطناعي</title>
+    <link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+
+    <header>
+        <!-- زر لتبديل اللغة -->
+        <div class="language-toggle">
+            <button id="lang-toggle" onclick="toggleLanguage()">EN</button>
+        </div>
+    
+        <!-- قائمة التحكم -->
+        <nav class="control-menu">
+            <ul>
+                <li><a href="profile.html" id="profile-link"> ملفي الشخصي</a></li>
+                <li><a href="page2.html" id="home-link"> القائمة رئيسية</a></li>
+                <li><a href="page2.html" onclick="history.back()" id="back-link">الخلف</a></li>
+                <li><a href="index.html" onclick="logout()" id="logout-link">⬅ تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+
+<main>
+    <!-- 🔹 لوحة تحليلات الذكاء الاصطناعي -->
+    <section class="ai-dashboard">
+        <h2>📊 لوحة تحليلات الأداء</h2>
+        <ul>
+            <li>🔹 نسبة إنجاز الدراسة: <strong>85%</strong></li>
+            <li>🔹 معدل الحضور في المحاضرات: <strong>92%</strong></li>
+            <li>🔹 أكثر مادة يتم التفاعل معها: <strong>إدارة قواعد البيانات</strong></li>
+        </ul>
+    </section>
+
+    <!-- 🔹 توصيات الذكاء الاصطناعي -->
+    <section class="ai-recommendations">
+        <h2>🧠 التوصيات الذكية</h2>
+        <p>⚡ يوصى بتخصيص وقت إضافي لدراسة **تحليل وتصميم النظم** بناءً على أدائك.</p>
+        <p>📅 هناك ورشة عمل حول **أمن المعلومات وإدارة المخاطر** تقام يوم **10 يونيو**، ننصحك بالتسجيل!</p>
+    </section>
+
+    <!-- 🔹 تحليل النشاطات التعليمية -->
+    <section class="activity-log">
+        <h2>📌 النشاطات الأخيرة</h2>
+        <ul>
+            <li>✅ تم إنهاء مقرر "إدارة المشاريع" بتقييم ممتاز.</li>
+            <li>⏳ طلب تعديل الجدول الدراسي قيد المراجعة.</li>
+            <li>📅 موعد الاختبار النهائي لمقرر "تحليل وتصميم النظم" يوم 15 يونيو 2025.</li>
+        </ul>
+    </section>
+
+    <!-- 🔹 إضافة مخطط تحليلي مرئي -->
+    <section class="chart-container">
+        <h2>📈 أداء المستخدم الأكاديمي</h2>
+        <canvas id="performanceChart"></canvas>
+    </section>
+</main>
+
+<footer>
+    <center>
+    <p> © 2025 منصة التحليلات الأكاديمية بالذكاء الاصطناعي - جميع الحقوق محفوظة</p>
+    </center>
+</footer>
+
+<!-- تضمين مكتبة رسوم بيانية -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    var ctx = document.getElementById('performanceChart').getContext('2d');
+    var chart = new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: ['إدارة قواعد البيانات', 'تحليل وتصميم النظم', 'إدارة المشاريع', 'أمن المعلومات','نظم دعم القرار'],
+            datasets: [{
+                label: 'مستوى التفاعل مع المواد',
+                data: [85, 80, 84.5, 88, 86.3],
+                backgroundColor: ['#0077b6', '#ff5733', '#28a745', '#ffc107', '#ff5733']
+            }]
+        }
+    });
+</script>
+
+</body>
+</html>

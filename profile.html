@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+    <header>
+        <!-- زر لتبديل اللغة -->
+        <div class="language-toggle">
+            <button id="lang-toggle" onclick="toggleLanguage()">EN</button>
+        </div>
+    
+        <!-- قائمة التحكم -->
+        <nav class="control-menu">
+            <ul>
+                <li><a href="profile.html" id="profile-link"> ملفي الشخصي</a></li>
+                <li><a href="page2.html" id="home-link"> القائمة رئيسية</a></li>
+                <li><a href="page2.html" onclick="history.back()" id="back-link">الخلف</a></li>
+                <li><a href="index.html" onclick="logout()" id="logout-link">⬅ تسجيل الخروج</a></li>
+            </ul>
+        </nav>
+    </header>
+<br>
+<main>
+    <!-- 🏷️ قسم ملفي الشخصي -->
+    <section class="profile-section">
+        <div class="profile-container">
+            <img src="Sour/صورة شخصية(1).jpg" class="profile-image">
+                        <h2>الملف الشخصي</h2>
+            <p><strong>الاسم:</strong> حسام المدني</p>
+            <p><strong>الرقم الجامعي:</strong> 20221024</p>
+            <p><strong>التخصص:</strong> نظم المعلومات الإدارية </p>
+            <p><strong>عدد الساعات المسجلة:</strong> <span class="highlight">15 ساعة</span></p>
+            <p><strong>البريد الإلكتروني:</strong> husaam@example.com</p>
+            <p><strong>رقم الهاتف:</strong> +966 500 123 456</p>
+
+
+            <!--  مؤشر مستوى التقدم الأكاديمي -->
+            <div class="progress-container">
+                <label> مستوى التقدم الأكاديمي</label>
+                <progress value="75" max="100"></progress>
+            </div>
+
+            <button class="edit-profile"> تعديل الملف الشخصي</button>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <center>
+            <p>© 2025 منصة الذكاء الاصطناعي التعليمي - جميع الحقوق محفوظة</p>
+    </center>
+</footer>
+
+</body>
+</html>

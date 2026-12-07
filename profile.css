@@ -1,0 +1,181 @@
+body {
+    font-family: "Arial", sans-serif;
+    background-image: url('sour/58aea3534a20e.avif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(4px);
+    margin: 0;
+    padding: 0;
+    color: #000000;
+}
+
+
+
+
+/* 🔹 تحسين تصميم القائمة العلوية */
+header {
+    background: rgba(4, 62, 77, 0.9);
+    backdrop-filter: blur(8px); /* تأثير زجاجي فاخر */
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* تحسين عناصر القائمة */
+nav ul {
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+nav ul li {
+    list-style: none;
+    margin: 0 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #ffffff;
+    font-weight: bold;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}
+
+nav ul li a:hover {
+    background: linear-gradient(135deg, #00c6ff, #0077b6);
+    transform: scale(1.07);
+}
+
+
+/* Control menu styling */
+.control-menu {
+    background: rgba(4, 62, 77, 0.85);
+    padding: 1px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 7px;
+}
+
+/* 🔹 تحسين تصميم قسم ملفي الشخصي */
+/* تصميم صندوق ملف المستخدم ثابت في المنتصف */
+.profile-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh; /* يبقى في منتصف الشاشة دائمًا */
+}
+
+/* صندوق ملف المستخدم */
+.profile-container {
+    width: 400px; /* تحديد حجم الصندوق */
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    text-align: center;
+}
+
+/* منع تحرك الصندوق */
+.profile-container:hover {
+    transform: none; /* لا يتحرك عند التفاعل */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+/* تحسين صورة البروفايل */
+.profile-image {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 1px solid rgb(32, 31, 25);
+}
+.profile-image:hover {
+     transform: scale(1.09); /* Light zoom effect on interaction */
+
+}
+
+/* زر تعديل الملف الشخصي */
+.edit-profile {
+    background: linear-gradient(135deg, #0077b6, #005f8f);
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.edit-profile:hover {
+    transform: scale(0.98); /* Light zoom effect on interaction */
+
+}
+
+
+
+/* تحسين حركة ظهور صندوق الملف الشخصي */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Footer styling */
+footer {
+    margin-top: 50px;
+    padding: 25px;
+    background: linear-gradient(135deg, rgb(63, 63, 63), #5cd7fc); /* Gradient from blue to pink */
+    color: white;
+    font-size: 18px;
+    border-radius: 12px;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+/* Overlay box styling */
+.overlay-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    height: 300px;
+    background: rgba(30, 30, 30, 0.7);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Language toggle button styling */
+.language-toggle {
+    position: absolute;
+    top: 8px;
+    left: 20px;
+    z-index: 10;
+}
+
+.language-toggle button {
+    background-color: #63addf;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    display: inline-block;
+}
+
+.language-toggle button:hover {
+    background-color: #ff6347;
+    transform: scale(1.1);
+}
